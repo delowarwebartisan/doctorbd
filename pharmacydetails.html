@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>DoctorsBd</title>
+
+<!-- css link start -->
+
+<!-- font link -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- icon link -->
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.min.css">
+
+<!-- bootstrap link -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+
+<!--anumation frame link -->
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slick-theme.css">
+<link rel="stylesheet" href="css/animate.min.css">
+
+<!-- responsive link -->
+<link rel="stylesheet" href="css/media.css">
+
+<!-- style link -->
+<link rel="stylesheet" href="css/style.css">
+<!-- css link end -->
+</head>
+<body>
+
+<!-- header part start -->
+<header>
+	<div id="nav_part">
+		<nav class="navbar navbar-expand-lg ">
+			<div class="container">
+				<div class="nav_title"><a class="navbar-brand text-primary" href="#">HealthCorner</a></div>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbaritem" aria-controls="navbaritem" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbaritem">
+					<ul class="navbar-nav ms-auto  mb-2 mb-lg-0">
+						<li class="nav-item">
+							<a class="nav-link  mt-2" aria-current="page" href="#">Doctors</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Hospitals</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Medicines</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Ambulance</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Blood</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Blog & News</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Contact</a>
+						</li>
+						<li class="nav-item ">
+							<button type="button" class="btn btn-primary rounded-2 ">Login/Sinup</button>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</div>
+</header>
+
+<!-- header part end -->
+<section class="mt-5 mb-5" id="pharmacy-details-page">
+  <div class="container">
+
+    <!-- Pharmacy Header -->
+    <div class="pharmacy-header-box">
+      <div class="row align-items-center">
+
+        <!-- Image with Verified & Open -->
+        <div class="col-lg-5 text-center position-relative mb-3 mb-lg-0">
+          <img src="img/pharmacy.jpg" alt="Popular Pharmacy" class="img-fluid rounded-4">
+          <!-- Verified & Open Badge on Top of Image -->
+          <div class="pharmacy-badge-top">
+            <span class="badge bg-success">✔ Verified</span>
+            <span class="badge bg-primary">Open</span>
+          </div>
+        </div>
+
+        <!-- Pharmacy Info -->
+        <div class="col-lg-7">
+          <h1 class="pharmacy-title">Popular Pharmacy</h1>
+          <p class="pharmacy-subtitle">Certified & Trusted Pharmacy</p>
+
+          <div class="pharmacy-meta-info mb-2">
+            <span>📍 Panchlaish, Chattogram</span>
+            <span>⏱ Open 9:00 AM - 9:00 PM</span>
+            <span>📞 +880123456789</span>
+          </div>
+
+          <div class="pharmacy-rating-info mb-2">
+            ★★★★★ <small>(230 reviews)</small>
+          </div>
+
+          <!-- Top Buttons: Call, WhatsApp, Messenger -->
+          <div class="pharmacy-top-buttons d-flex flex-wrap gap-2">
+            <a href="tel:+880123456789" target="_blank" class="btn btn-primary btn-lg rounded-2">Call</a>
+            <a href="https://wa.me/880123456789" target="_blank" class="btn btn-success btn-lg">WhatsApp</a>
+            <a href="https://m.me/PopularPharmacy" target="_blank" class="btn btn-info btn-lg text-white">Messenger</a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Info Grid with Equal Height -->
+    <div class="row mt-4 d-flex align-items-stretch">
+
+      <!-- LEFT: About & Services -->
+      <div class="col-lg-8 mb-3 mb-lg-0">
+        <div class="pharmacy-info-card">
+          <h2>About Pharmacy</h2>
+          <p>
+            Popular Pharmacy is a certified and trusted pharmacy in Chattogram providing high-quality medicines, allopathic & OTC products. We ensure patient safety, professional service, and quick delivery for prescriptions and medical advice.
+          </p>
+
+          <h2>Services & Information</h2>
+          <div class="pharmacy-service-list">
+            <span>💊 Allopathic Medicines</span>
+            <span>🌿 OTC & Herbal Products</span>
+            <span>📄 Prescription Fulfillment</span>
+            <span>📦 Delivery Service</span>
+            <span>🛡 Certified & Trusted</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Map -->
+      <div class="col-lg-4">
+        <div class="pharmacy-side-card ">
+          <h3 class="">Location Map
+            <a href="https://www.google.com/maps/dir/?api=1&destination=Panchlaish,Chattogram" target="_blank" class="btn btn-primary rounded-2 p-2">Get Directions</a>
+          </h3>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- doctors details part end -->
+<!-- footer part start-->
+<footer id="footer_part" class="wow animate__animated animate__slideInDown">
+	<div class="container">
+		<div class="footer_body pb-4 border-bottom border-secondary">
+			<div class="row">
+				<div class="col-lg-4">
+					<div class="footer_f text-light">
+						<div class="f-nam d-flex">
+							<i class="fa-solid fa-heart-circle-check text-white bg-primary p-1 me-2"></i>
+							<h6 class="fw-bold text-primary">Surya Nursing Home</h6>
+						</div>
+						<address>Sahibabad, Ghaziabad, Uttar Pradesh 201005</address>
+						<p>+91-88787878787</p>
+						<p>info@Suryanursinghome.com</p>
+						<div class="med_icon">
+							<a href="#"><i class="fa-brands fa-facebook rounded-circle fs-2 text-white bg-primary  me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-twitter rounded-circle fs-5 text-primary bg-white p-2  me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-youtube rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-pinterest rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>							
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-2">
+					<div class="sec_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>About Us</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Pricing</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Gallery</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Appointment</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Privacy Policy</a></li>			
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="third_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="third_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="copy_right text-light d-flex justify-content-between p-2">
+			<p>Copyright ©2023 Surya Nursing Home.com. All Rights Reserved</p>
+			<p>Develop by Md Delowar Hossain</p>
+		</div>
+	</div>
+</footer>
+<!-- footer part end-->
+
+
+
+
+
+
+
+
+<!-- js link start -->
+<script src="js/all.min.js"></script>	
+<script src="js/bootstrap.bundle.min.js"></script>	
+<script src="js/jquery-3.7.1.min.js"></script>	
+<script src="js/slick.min.js"></script>	
+<script src="js/wow.min.js"></script>	
+<script src="js/script.js"></script>
+<!-- js link end -->	
+</body>
+</html>

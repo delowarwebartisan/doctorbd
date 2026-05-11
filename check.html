@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard Layout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      overflow: hidden;
+    }
+
+    .left-panel,
+    .right-panel {
+      height: 100vh;
+      position: sticky;
+      top: 0;
+    }
+
+    .middle-content {
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .menu-btn {
+      text-align: left;
+      border: 1px solid #444;
+    }
+
+    .menu-btn:hover {
+      background-color: #0d6efd;
+      border-color: #0d6efd;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- LEFT COLUMN -->
+    <aside class="col-lg-3 col-md-4 bg-light p-4 left-panel border-end">
+      <div class="text-center">
+        <img src="https://via.placeholder.com/120"
+             class="rounded-circle mb-3"
+             alt="Profile">
+
+        <h5>Md Delowar Hossain</h5>
+        <small class="text-muted">
+          Full-Stack Web Developer<br>
+          Sub Assistant Engineer (BPDB)
+        </small>
+      </div>
+
+      <hr>
+
+      <h6>Skills</h6>
+      <ul class="list-unstyled small">
+        <li>✔ HTML, CSS, JavaScript</li>
+        <li>✔ PHP & MySQL</li>
+        <li>✔ Laravel</li>
+        <li>✔ WordPress</li>
+      </ul>
+    </aside>
+
+    <!-- MIDDLE COLUMN -->
+    <main class="col-lg-8 col-md-8 p-4 middle-content">
+        <div id="divone">
+                  <h3>Dashboard1</h3>
+      <p>
+        This is the main content area.  
+        When you create multi-page HTML (about.html, service.html etc),
+        only this part will change.
+      </p>
+
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.  
+      Scroll works only in this middle section.</p>
+
+      <div style="height:800px"></div>
+      <p>Bottom content</p>
+        </div>
+ <div id="divtwo">
+                  <h3>Dashboard2</h3>
+      <p>
+        This is the main content area.  
+        When you create multi-page HTML (about.html, service.html etc),
+        only this part will change.
+      </p>
+
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.  
+      Scroll works only in this middle section.</p>
+
+      <div style="height:800px"></div>
+      <p>Bottom content</p>
+        </div>
+
+    </main>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="col-lg-1 bg-dark text-white p-3 right-panel">
+      <h6 class="text-center mb-4">Pages</h6>
+
+      <a href="index.html" class="btn btn-dark w-100 mb-2 menu-btn">
+        <i class="fa-solid fa-gauge"></i> Dashboard
+      </a>
+
+      <a href="#divone" class="btn btn-dark w-100 mb-2 menu-btn">
+        <i class="fa-solid fa-user"></i> About
+      </a>
+
+      <a href="#divtwo" class="btn btn-dark w-100 mb-2 menu-btn">
+        <i class="fa-solid fa-briefcase"></i> Services
+      </a>
+
+      <a href="skill.html" class="btn btn-dark w-100 mb-2 menu-btn">
+        <i class="fa-solid fa-chart-simple"></i> Skills
+      </a>
+
+      <a href="portfolio.html" class="btn btn-dark w-100 mb-2 menu-btn">
+        <i class="fa-solid fa-folder-open"></i> Portfolio
+      </a>
+    </aside>
+
+  </div>
+</div>
+
+</body>
+</html>

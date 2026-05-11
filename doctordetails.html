@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>DoctorsBd</title>
+
+<!-- css link start -->
+
+<!-- font link -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- icon link -->
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.min.css">
+
+<!-- bootstrap link -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+
+<!--anumation frame link -->
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slick-theme.css">
+<link rel="stylesheet" href="css/animate.min.css">
+
+<!-- responsive link -->
+<link rel="stylesheet" href="css/media.css">
+
+<!-- style link -->
+<link rel="stylesheet" href="css/style.css">
+<!-- css link end -->
+</head>
+<body>
+
+<!-- header part start -->
+<header>
+	<div id="nav_part">
+		<nav class="navbar navbar-expand-lg ">
+			<div class="container">
+				<div class="nav_title"><a class="navbar-brand text-primary" href="#">HealthCorner</a></div>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbaritem" aria-controls="navbaritem" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbaritem">
+					<ul class="navbar-nav ms-auto  mb-2 mb-lg-0">
+						<li class="nav-item">
+							<a class="nav-link  mt-2" aria-current="page" href="#">Doctors</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Hospitals</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Medicines</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Ambulance</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Blood</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Blog & News</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link mt-2" href="#">Contact</a>
+						</li>
+						<li class="nav-item ">
+							<button type="button" class="btn btn-primary rounded-2 ">Login/Sinup</button>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</div>
+</header>
+
+<!-- header part end -->
+<!-- doctors details part start -->
+
+<section id="search-result">
+  <div class="container">
+
+    <div class="section-heading pb-4 pt-5">
+      <h1 class="text-center text-primary pb-4 fw-bold fs-2">
+        Doctors Information
+      </h1>
+    </div>
+
+    <div class="row">
+
+      <!-- FILTER PANEL -->
+      <div class="col-lg-3 mb-4">
+        <div class="doctor-filter-panel p-4 sticky-top">
+          <h5 class="mb-3 fw-bold text-primary">Refine Search</h5>
+
+          <div class="mb-3">
+            <label class="form-label">Speciality</label>
+            <select class="form-select">
+              <option>All</option>
+              <option>Gastroenterology</option>
+              <option>Medicine</option>
+              <option>Cardiology</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">District</label>
+            <select class="form-select">
+              <option>All</option>
+              <option>Chittagong</option>
+              <option>Dhaka</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Doctor Name</label>
+            <input type="text" class="form-control" placeholder="Doctor name">
+          </div>
+
+          <button class="btn btn-primary w-100 mt-2">Apply Filter</button>
+        </div>
+      </div>
+
+      <!-- DOCTOR CARD -->
+      <div class="col-lg-9 col-12">
+        <div class="doctor-profile-card">
+
+          <div class="d-flex profile-flex">
+
+            <!-- DOCTOR INFORMATION -->
+            <div class="doctor-profile-info p-4 flex-fill">
+
+              <div class="d-flex align-items-center mb-3">
+                <img src="img/doctor.png"
+                     class="doctor-profile-photo me-3"
+                     alt="Dr. Salahuddin Mohammed Ali Haider">
+
+                <div>
+                  <h5 class="fw-bold mb-1">
+                    Dr. Salahuddin Mohammed Ali Haider
+                  </h5>
+                  <small class="text-primary">
+                    <i class="fa-solid fa-stethoscope me-1"></i>
+                    Gastroenterology, Liver & Medicine Specialist
+                  </small>
+                </div>
+              </div>
+
+              <p class="small text-muted mb-2">
+                <i class="fa-solid fa-graduation-cap me-2 text-primary"></i>
+                MBBS, FCPS (Medicine), MD (Gastroenterology),
+                FRCP (Glasgow), MACG (USA)
+              </p>
+
+              <p class="small text-muted mb-2">
+                <i class="fa-solid fa-award me-2 text-primary"></i>
+                Training in Diagnostic & Therapeutic Endoscopy (USA)
+              </p>
+
+              <p class="small text-muted mb-2">
+                <i class="fa-solid fa-user-tie me-2 text-primary"></i>
+                Associate Professor, Gastroenterology
+              </p>
+
+              <p class="small text-muted mb-3">
+                <i class="fa-solid fa-hospital me-2 text-primary"></i>
+                Chittagong Medical College & Hospital
+              </p>
+
+              <div class="doctor-rating text-warning mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <small class="text-muted ms-1">(309)</small>
+              </div>
+
+            </div>
+
+            <!-- CHAMBER & APPOINTMENT -->
+            <div class="doctor-chamber-info p-4 flex-fill pb-0">
+
+              <h6 class="fw-bold mb-3 text-primary">
+                <i class="fa-solid fa-clinic-medical me-2"></i>
+                Chamber & Appointment
+              </h6>
+
+              <p class="small mb-2">
+                <i class="fa-solid fa-location-dot me-2"></i>
+                <strong>Popular Diagnostic Center, Chittagong</strong><br>
+                Room 504, 20/B, K. B. Fazlul Kader Road,
+                Panchlaish, Chattogram
+              </p>
+
+              <p class="small mb-2">
+                <i class="fa-solid fa-clock me-2"></i>
+                Visiting Hour: 6:00 PM – 10:00 PM <br>
+                <span class="text-danger">(Closed: Friday)</span>
+              </p>
+
+              <p class="small mb-3">
+                <i class="fa-solid fa-phone me-2"></i>
+                Appointment:<br>
+                +8809666787810<br>
+                +8801797526762
+              </p>
+
+              <a href="tel:+8809666787810"
+                 class="btn btn-primary w-100 mb-3">
+                <i class="fa-solid fa-phone"></i> Call Now
+              </a>
+
+            </div>
+          </div>
+
+          <!-- ABOUT DOCTOR -->
+          <div class="doctor-about-section p-4">
+            <h6 class="fw-bold text-primary mb-2">
+              About Dr. Salahuddin Mohammed Ali Haider
+            </h6>
+
+            <p class="small text-muted mb-0">
+              Dr. Salahuddin Mohammed Ali Haider is a highly experienced
+              Gastroenterology and Liver Diseases Specialist in Chittagong,
+              renowned for his compassionate patient care and academic
+              contributions. He holds MBBS, FCPS (Medicine),
+              MD (Gastroenterology), and FRCP (Glasgow) qualifications and
+              currently serves as an Associate Professor in the Department
+              of Gastroenterology at Chittagong Medical College & Hospital.
+              <br><br>
+              Dr. Haider specializes in the diagnosis and treatment of
+              liver diseases, gastrointestinal disorders, and digestive
+              system conditions including hepatitis B & C, fatty liver,
+              liver cirrhosis, jaundice, peptic ulcer, inflammatory bowel
+              disease (IBD), chronic diarrhea, gastritis, acid reflux,
+              and abdominal pain.
+              <br><br>
+              He is known for combining advanced diagnostic techniques with
+              personalized treatment plans to ensure optimal patient outcomes.
+              Patients can consult him at Popular Diagnostic Center,
+              Chittagong from 6pm to 10pm (except Friday). His dedication to
+              liver and digestive health has made him one of the most trusted
+              specialists in the region.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- doctors details part end -->
+<!-- footer part start-->
+<footer id="footer_part" class="wow animate__animated animate__slideInDown">
+	<div class="container">
+		<div class="footer_body pb-4 border-bottom border-secondary">
+			<div class="row">
+				<div class="col-lg-4">
+					<div class="footer_f text-light">
+						<div class="f-nam d-flex">
+							<i class="fa-solid fa-heart-circle-check text-white bg-primary p-1 me-2"></i>
+							<h6 class="fw-bold text-primary">Surya Nursing Home</h6>
+						</div>
+						<address>Sahibabad, Ghaziabad, Uttar Pradesh 201005</address>
+						<p>+91-88787878787</p>
+						<p>info@Suryanursinghome.com</p>
+						<div class="med_icon">
+							<a href="#"><i class="fa-brands fa-facebook rounded-circle fs-2 text-white bg-primary  me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-twitter rounded-circle fs-5 text-primary bg-white p-2  me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-youtube rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>
+							<a href="#"><i class="fa-brands fa-pinterest rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>							
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-2">
+					<div class="sec_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>About Us</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Pricing</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Gallery</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Appointment</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Privacy Policy</a></li>			
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="third_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+						</ul>
+					</div>
+				</div>
+				<div class="col-lg-3">
+					<div class="third_col">
+						<ul class="list-unstyled">
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+							<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="copy_right text-light d-flex justify-content-between p-2">
+			<p>Copyright ©2023 Surya Nursing Home.com. All Rights Reserved</p>
+			<p>Develop by Md Delowar Hossain</p>
+		</div>
+	</div>
+</footer>
+<!-- footer part end-->
+
+
+
+
+
+
+
+
+<!-- js link start -->
+<script src="js/all.min.js"></script>	
+<script src="js/bootstrap.bundle.min.js"></script>	
+<script src="js/jquery-3.7.1.min.js"></script>	
+<script src="js/slick.min.js"></script>	
+<script src="js/wow.min.js"></script>	
+<script src="js/script.js"></script>
+<!-- js link end -->	
+</body>
+</html>

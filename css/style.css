@@ -1,0 +1,1669 @@
+body{
+
+}
+uk, li, a{
+  list-style: none;
+  text-decoration: none;
+
+}
+
+
+/*header part css start*/
+
+
+
+
+#nav_part .nav_title a{
+  font-size: 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+
+}
+#navbaritem ul li{
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 16px;
+  padding: 0px 5px;
+
+}
+#navbaritem ul li a{
+  color: white;
+  font-size: 15px;
+  color: black;
+  
+}
+#navbaritem ul li a:hover{
+  color: #0D6EFD;
+  
+}
+
+
+/* Navbar link position relative for pseudo elements */
+.navbar-nav .nav-link {
+  position: relative;
+  padding: 6px 12px;
+  transition: color 0.3s;
+}
+
+/* Top & bottom borders */
+.navbar-nav .nav-link::before,
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0;
+  background-color: #0D6EFD;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link::before { top: 0; left: 0; }
+.navbar-nav .nav-link::after { bottom: 0; right: 0; }
+
+/* Left & right borders */
+.navbar-nav .nav-link::before-left,
+.navbar-nav .nav-link::after-right {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 0;
+  background-color: #0D6EFD;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link::before-left { top: 0; left: 0; }
+.navbar-nav .nav-link::after-right { bottom: 0; right: 0; }
+
+/* Hover effect: move all borders around item */
+.navbar-nav .nav-link:hover::before,
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link:hover::before-left,
+.navbar-nav .nav-link:hover::after-right {
+  height: 100%;
+}
+
+
+
+/* Banner image */
+/* Hero Background Image */
+.hero-bg-image {
+  height: 80vh;
+  min-height: 400px;
+  object-fit: cover;
+}
+
+/* Overlay */
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Text Content */
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+/* Doctor Image */
+.hero-doctor-img {
+  max-width: 420px;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.35));
+}
+
+
+
+
+
+/*doctor search section*/
+
+
+.search-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  position: relative;
+  top: -120px;
+  left: 0px;
+
+}
+
+.service-tabs .nav-link {
+  border-radius: 30px;
+  padding: 8px 20px;
+  font-weight: 600;
+  color: #0D6EFD;
+}
+
+.service-tabs .nav-link.active {
+  background: #0D6EFD;
+  color: #fff;
+}
+
+.form-select,
+.form-control {
+  height: 50px;
+  border-radius: 12px;
+}
+
+.form-select:focus,
+.form-control:focus {
+  border-color: #0D6EFD;
+  box-shadow: 0 0 0 0.15rem rgba(13,110,253,.15);
+}
+
+.btn-primary {
+  height: 50px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.service-btn {
+  width: 120px;
+  height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: #ffffff;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+  color: #0D6EFD;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  border-radius: 0px !important;
+}
+
+.service-btn i {
+  font-size: 26px;
+}
+
+/* Hover */
+.service-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.12);
+}
+
+/* Active */
+.service-tabs .nav-link.active {
+  background: #0D6EFD;
+  color: #ffffff;
+  box-shadow: 0 5px 10px rgba(13,110,253,0.45);
+}
+
+.service-tabs .nav-link.active i {
+  color: #ffffff;
+}
+
+/*doctor list start*/
+#doctor-section {
+  background: rgba(13, 110, 253, 0.2);
+  padding: 50px 0 30px;
+}
+
+.doctor-search-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  margin-bottom: 40px;
+}
+
+.doctor-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: all .3s ease;
+}
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(13,110,253,.2);
+}
+
+.doctor-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.doctor-info {
+  padding: 15px 20px;
+}
+
+.doctor-info h3 {
+  font-size: 1.15rem;
+  margin-bottom: 5px;
+}
+
+.doctor-info .text-muted i,
+.doctor-info .text-primary i {
+  color: #0d6efd;
+}
+
+.doctor-rating i {
+  color: #ffc107;
+  font-size: 14px;
+}
+
+.btn-more {
+  margin-top: 10px;
+}
+
+/*doctors detail css code start*/
+
+#search-result {
+  background: #F8F9FA;
+  padding-bottom: 50px;
+}
+
+/* Filter Panel */
+.doctor-filter-panel {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  top: 100px;
+}
+
+/* Doctor Card */
+.doctor-profile-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(0,0,0,.08);
+  overflow: hidden;
+  transition: .3s ease;
+  margin-bottom: 30px;
+}
+
+.doctor-profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 50px rgba(13,110,253,.25);
+}
+
+.doctor-profile-card .d-flex {
+  flex-direction: column;
+}
+
+@media (min-width: 992px) {
+  .doctor-profile-card .d-flex {
+    flex-direction: row;
+  }
+}
+
+.doctor-profile-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(13,110,253,.25);
+}
+
+.doctor-chamber-info {
+  background: #F8F9FA;
+  border-left: 4px solid #0D6EFD;
+}
+
+.doctor-about-section {
+  background: #F1F5F9;
+  border-top: 1px solid #DDD;
+}
+
+.doctor-rating i {
+  font-size: 14px;
+}
+
+@media (max-width: 991px) {
+  .doctor-chamber-info {
+    border-left: 0;
+    border-top: 4px solid #0D6EFD;
+    margin-top: 20px;
+  }
+}
+
+/*doctors detail css code end*/
+
+/* ===============================
+   Hospital Section
+================================ */
+#hospital-section {
+  background: white;
+  padding: 60px 0;
+}
+
+/* Section Title */
+.hospital-section-title h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.hospital-section-title p {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+/* Search Box */
+.hospital-search-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.hospital-search-input {
+  height: 48px;
+}
+
+.hospital-search-btn {
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  height: 48px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.hospital-search-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Hospital Card */
+.hospital-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(0,0,0,.08);
+  transition: all .3s ease;
+  margin-bottom: 30px;
+}
+
+.hospital-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 55px rgba(13,110,253,.25);
+}
+
+/* Image */
+.hospital-card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Body */
+.hospital-card-body {
+  padding: 20px;
+}
+
+.hospital-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.hospital-type {
+  color: #0d6efd;
+  font-size: .9rem;
+  margin-bottom: 10px;
+}
+
+/* Services */
+.hospital-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: .85rem;
+  margin-bottom: 10px;
+}
+
+.hospital-services span {
+  background: #eef4ff;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* Location */
+.hospital-location {
+  font-size: .9rem;
+  color: #6c757d;
+  margin-bottom: 8px;
+}
+
+/* Rating */
+.hospital-rating {
+  color: #ffc107;
+  font-size: .9rem;
+}
+
+.hospital-rating span {
+  color: #6c757d;
+}
+
+/* Footer */
+.hospital-card-footer {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.hospital-call-btn,
+.hospital-details-btn {
+  flex: 1;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hospital-call-btn {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.hospital-details-btn {
+  background: #f1f5f9;
+  color: #0d6efd;
+}
+
+.hospital-details-btn:hover {
+  background: #e2e8f0;
+}
+
+/* More Button */
+.hospital-more-btn {
+  background: transparent;
+  border: 2px solid #0d6efd;
+  color: #0d6efd;
+  padding: 10px 40px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.hospital-more-btn:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+/* ===============================
+   Hospital Details Page
+================================ */
+#hospital-details-page {
+  background: #f8fafc;
+  padding: 60px 0;
+}
+
+/* Header */
+.hospital-header-box {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.08);
+}
+
+.hospital-logo-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 5px solid rgba(13,110,253,.2);
+}
+
+.hospital-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hospital-subtitle {
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.hospital-meta-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 10px 0;
+  font-size: .95rem;
+}
+
+.hospital-rating-info {
+  color: #ffc107;
+  font-size: 1rem;
+}
+
+/* Info Cards */
+.hospital-info-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.07);
+  margin-bottom: 25px;
+}
+
+.info-card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #0d6efd;
+}
+
+.info-card-text {
+  color: #6c757d;
+  line-height: 1.7;
+}
+
+/* Services */
+.hospital-service-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hospital-service-list span {
+  background: #eef4ff;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: .85rem;
+}
+
+/* Doctors */
+.hospital-doctor-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doctor-mini-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.doctor-mini-card img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.doctor-mini-card h4 {
+  font-size: .95rem;
+  margin-bottom: 0;
+}
+
+.doctor-mini-card p {
+  font-size: .8rem;
+  color: #6c757d;
+}
+
+.hospital-view-doctors-btn {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+/* Side Card */
+.hospital-side-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.07);
+  margin-bottom: 25px;
+}
+
+.hospital-call-action {
+  display: block;
+  background: #0d6efd;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 15px;
+}
+/* ===============================
+   Emergency & Ambulance
+================================ */
+.hospital-emergency-box {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px dashed #cfe2ff;
+}
+
+.hospital-emergency-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+
+.hospital-emergency-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff5f5;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.emergency-label {
+  font-size: .85rem;
+  font-weight: 600;
+  color: #6c757d;
+}
+
+.emergency-number,
+.ambulance-number {
+  font-weight: 700;
+  color: #dc3545;
+  text-decoration: none;
+}
+
+.ambulance-number {
+  color: #0d6efd;
+}
+
+
+/* Map */
+.hospital-map-placeholder {
+  height: 220px;
+  background: #e2e8f0;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-weight: 600;
+}
+
+
+/*pharmacy part start*/
+#pharmacy-section {
+  background: rgba(13, 110, 253, 0.2);
+  padding: 70px 0;
+}
+
+/* Search Card */
+.pharmacy-search-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 14px 35px rgba(0,0,0,.08);
+}
+#pharmacy-listing-section {
+  background: #f8f9fa;
+  padding: 60px 0;
+}
+
+
+/* Pharmacy Card */
+/* Card */
+.pharmacy-shop-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.pharmacy-shop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(13,110,253,0.25);
+}
+
+/* Image */
+.pharmacy-card-img {
+  position: relative;
+}
+
+.pharmacy-card-img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Status badges */
+.pharmacy-status {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.pharmacy-status.open {
+  background: #198754;
+}
+
+.pharmacy-status.closed {
+  background: #dc3545;
+}
+
+.pharmacy-verified {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #0d6efd;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* Body */
+.pharmacy-card-body {
+  padding: 18px;
+}
+
+.pharmacy-name {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.pharmacy-location,
+.pharmacy-phone {
+  font-size: 0.9rem;
+  color: #6c757d;
+  margin-bottom: 4px;
+}
+
+.pharmacy-location i,
+.pharmacy-phone i {
+  color: #0d6efd;
+  margin-right: 6px;
+}
+
+.pharmacy-rating {
+  color: #ffc107;
+  font-size: 0.9rem;
+}
+.pharmacy-time,
+.pharmacy-trust {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.pharmacy-time i,
+.pharmacy-trust i {
+  color: #0D6EFD;
+  margin-right: 6px;
+}
+
+/* Action icons */
+.pharmacy-actions {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0;
+}
+.pharmacy-actions a {
+  text-decoration: none;
+}
+
+
+.pharmacy-actions .action-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #f1f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0D6EFD;
+  transition: .3s;
+}
+
+.pharmacy-actions .action-btn:hover {
+  background: #0D6EFD;
+  color: #fff;
+}
+
+/* Pharmacy Header */
+.pharmacy-header-box {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 18px 45px rgba(13,110,253,0.1);
+  margin-bottom: 30px;
+}
+
+.pharmacy-header-box img {
+  width: 100%;
+  border-radius: 20px;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* Badge on top of image */
+.pharmacy-badge-top {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pharmacy-badge-top .badge {
+  font-size: 1rem;
+  padding: 4px 8px;
+}
+
+/* Titles and text */
+.pharmacy-title {
+  color: #0D6EFD;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.pharmacy-subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.pharmacy-meta-info span {
+  display: inline-block;
+  margin-right: 15px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.pharmacy-rating-info {
+  color: #ffc107;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Top buttons */
+.pharmacy-top-buttons .btn {
+  font-size: 1rem;
+  padding: 0.75rem 0.75rem;
+  font-weight: bold;
+}
+
+/* Info card */
+.pharmacy-info-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  height: 100%;
+}
+
+.pharmacy-info-card h2 {
+  color: #0D6EFD;
+  margin-bottom: 15px;
+}
+
+.pharmacy-info-card p, .pharmacy-info-card span {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.pharmacy-service-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Map Card */
+.pharmacy-side-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.pharmacy-side-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.pharmacy-side-card iframe {
+  border-radius: 15px;
+  border: 2px solid #0D6EFD;
+  flex-grow: 1;
+  width: 100%;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .pharmacy-header-box .row {
+    flex-direction: column;
+  }
+  .pharmacy-header-box img {
+    max-width: 100%;
+    margin-bottom: 15px;
+  }
+}
+
+
+/* ===============================
+   Ambulance Section
+================================ */
+#ambulance-section {
+  background: #f8fafc;
+  padding: 70px 0;
+}
+
+/* Title */
+.ambulance-section-title h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.ambulance-section-title p {
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+/* Search Box */
+.ambulance-search-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  margin-top: 30px;
+}
+
+.ambulance-input {
+  height: 48px;
+  border-radius: 12px;
+}
+
+.ambulance-search-btn {
+  width: 100%;
+  height: 48px;
+  border: none;
+  background: #0d6efd;
+  color: #ffffff;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.ambulance-search-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Card */
+.ambulance-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(0,0,0,.08);
+  transition: .3s ease;
+}
+
+.ambulance-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 55px rgba(13,110,253,.25);
+}
+
+/* Header */
+.ambulance-card-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: #eef4ff;
+}
+
+.ambulance-status {
+  font-size: .75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.ambulance-status.available {
+  background: #198754;
+}
+
+.ambulance-type {
+  font-size: .75rem;
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* Body */
+.ambulance-card-body {
+  padding: 20px;
+}
+
+.ambulance-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ambulance-location,
+.ambulance-phone {
+  font-size: .9rem;
+  color: #6c757d;
+  margin-bottom: 6px;
+}
+
+.ambulance-location i,
+.ambulance-phone i {
+  color: #0d6efd;
+  margin-right: 6px;
+}
+
+.ambulance-info {
+  margin-top: 10px;
+  padding-left: 18px;
+  font-size: .85rem;
+  color: #555;
+}
+
+/* Footer */
+.ambulance-card-footer {
+  display: flex;
+  border-top: 1px solid #eee;
+}
+
+.ambulance-call-btn,
+.ambulance-details-btn {
+  flex: 1;
+  text-align: center;
+  padding: 12px 0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ambulance-call-btn {
+  background: #0d6efd;
+  color: #ffffff;
+}
+
+.ambulance-details-btn {
+  background: #f1f5f9;
+  color: #0d6efd;
+}
+
+.ambulance-details-btn:hover {
+  background: #e2e8f0;
+}
+/* Image */
+.ambulance-card-image {
+  position: relative;
+}
+
+.ambulance-card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Badges on image */
+.ambulance-card-image .ambulance-status {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+.ambulance-card-image .ambulance-type {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #0d6efd;
+  color: #ffffff;
+  font-size: .75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+#ambulance-details-page {
+  background: #f8fafc;
+  padding: 60px 0;
+}
+
+/* Header */
+.ambulance-header-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.08);
+}
+
+.ambulance-main-img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Badges */
+.ambulance-badge-group {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  gap: 8px;
+}
+
+.ambulance-badge-group .badge {
+  padding: 5px 12px;
+  font-size: .8rem;
+  border-radius: 20px;
+  color: #fff;
+}
+
+.badge.available { background: #198754; }
+.badge.type { background: #0d6efd; }
+
+/* Titles */
+.ambulance-title {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.ambulance-subtitle {
+  color: #6c757d;
+  margin-bottom: 10px;
+}
+
+/* Meta */
+.ambulance-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: .95rem;
+}
+
+.ambulance-meta i {
+  color: #0d6efd;
+  margin-right: 6px;
+}
+
+/* Actions */
+.ambulance-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.action-call,
+.action-whatsapp {
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+}
+
+.action-call { background: #0d6efd; }
+.action-whatsapp { background: #198754; }
+
+/* Info Card */
+.ambulance-info-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.07);
+  height: 100%;
+}
+
+.ambulance-info-card h2 {
+  color: #0d6efd;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.ambulance-feature-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ambulance-feature-list span {
+  background: #eef4ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: .85rem;
+}
+
+/* Side Card */
+.ambulance-side-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.07);
+  height: 100%;
+}
+
+.ambulance-side-card h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.direction-btn {
+  font-size: .8rem;
+  padding: 6px 12px;
+  background: #0d6efd;
+  color: #fff;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.ambulance-side-card iframe {
+  width: 100%;
+  height: 220px;
+  border-radius: 14px;
+  border: 2px solid #0d6efd;
+  margin-top: 10px;
+}
+
+/* Emergency */
+.emergency-box {
+  margin-top: 15px;
+  background: #fff5f5;
+  padding: 12px;
+  border-radius: 14px;
+}
+
+.emergency-box h4 {
+  color: #dc3545;
+  font-size: 1rem;
+}
+
+.emergency-box a {
+  color: #dc3545;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ===============================
+   Blood Donor Section
+================================ */
+#blood-donor-section {
+  background: rgba(13, 110, 253, 0.2); /* HealthCorner blue background */
+  padding: 70px 0;
+}
+
+/* Header */
+.section-header h2 {
+  font-weight: 700;
+  color: #0D6EFD; /* blue */
+}
+
+.section-header p {
+  color: #6c757d;
+}
+
+/* Search Box */
+.donor-search-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  transition: all 0.3s ease;
+}
+
+.donor-search-box input:focus,
+.donor-search-box select:focus {
+  border-color: #0D6EFD;
+  box-shadow: 0 0 0 0.15rem rgba(13,110,253,.25);
+}
+
+/* Search Button */
+.donor-search-btn {
+  background: #0D6EFD;
+  color: #fff;
+  height: 48px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.donor-search-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Card */
+.blood-donor-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blood-donor-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 45px rgba(13,110,253,.25);
+}
+
+/* Blood Group */
+.blood-group {
+  display: inline-block;
+  background: #0D6EFD; /* blue */
+  color: #fff;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+/* Donor Info */
+.donor-name {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.donor-meta {
+  font-size: .9rem;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+/* Donor meta icon */
+.donor-meta i,
+.donor-meta i svg {
+  color: #0D6EFD; /* blue */
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+
+/* Common styles */
+.donor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.donor-actions .action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;         /* icon spacing */
+  padding: 10px 16px;
+  min-height: 40px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  white-space: nowrap;
+  flex: 1 1 auto;  /* responsive width */
+  text-align: center;
+  transition: all 0.25s ease;
+}
+
+/* Call button */
+.donor-actions .call {
+  background: #0D6EFD;
+  color: #fff;
+  border-color: #0D6EFD;
+}
+.donor-actions .call:hover {
+  background: #0b5ed7;
+}
+
+/* WhatsApp button */
+.donor-actions .whatsapp {
+  background: #25D366;
+  color: #fff;
+  border-color: #25D366;
+}
+.donor-actions .whatsapp:hover {
+  background: #1ebe5d;
+}
+
+/* View Details button */
+.donor-actions .view {
+  background: #fff;
+  color: #0D6EFD;
+  border-color: #0D6EFD;
+}
+.donor-actions .view:hover {
+  background: #0D6EFD;
+  color: #fff;
+}
+
+/* Mobile adjustments */
+@media (max-width: 576px) {
+  .donor-actions .action-btn {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
+
+/* More Donor Button */
+.more-donor-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #0D6EFD;
+  color: #fff;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.more-donor-btn:hover {
+  background: #0b5ed7;
+  color: #fff;
+  text-decoration: none;
+}
+.page-title {
+  text-align: center;
+  margin: 40px 0 20px 0;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #0D6EFD;
+}
+.donor-details-card {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+.donor-details-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 25px;
+  border-bottom: 1px solid #dee2e6;
+}
+.donor-details-header h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #0D6EFD;
+}
+.donor-blood-group {
+  font-size: 1.8rem;
+  font-weight: 700;
+  border: 3px solid #0D6EFD;
+  border-radius: 50%;
+  padding: 12px 25px;
+  color: #0D6EFD;
+}
+.donor-details-body {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 25px;
+}
+.donor-details-body .col-info {
+  flex: 1 1 50%;
+  padding: 10px 20px;
+}
+.donor-details-body p {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+.donor-details-body i {
+  color: #0D6EFD;
+  margin-right: 10px;
+}
+.donor-back-btn {
+  text-align: center;
+  padding: 25px;
+  background: #f1f3f5;
+}
+.donor-back-btn a {
+  text-decoration: none;
+  font-weight: 500;
+}
+@media(max-width: 768px){
+  .donor-details-body .col-info {
+    flex: 1 1 100%;
+    padding: 10px 0;
+  }
+}
+/* Contact Buttons */
+.donor-contact-buttons {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.donor-contact-buttons a {
+  flex: 1;
+  text-align: center;
+  padding: 10px 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.donor-contact-buttons a i {
+  margin-right: 8px;
+}
+.donor-contact-buttons .call { background-color: #0D6EFD; }
+.donor-contact-buttons .whatsapp { background-color: #25D366; }
+.donor-contact-buttons .messenger { background-color: #0084FF; }
+.donor-contact-buttons a:hover { opacity: 0.85; }
+
+/*contact css start*/
+.contact-section {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.section-title h2 {
+  font-weight: 700;
+  color: #0D6EFD;
+}
+
+.section-title p {
+  color: #6c757d;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-info-card,
+.contact-form-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  height: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.contact-info-card h5,
+.contact-form-card h5 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #0D6EFD;
+}
+
+.contact-info-card p {
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.contact-info-card i {
+  color: #0D6EFD;
+  margin-right: 10px;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.contact-actions .btn {
+  flex: 1;
+  font-weight: 600;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.contact-actions .call {
+  background: #0D6EFD;
+}
+.contact-actions .whatsapp {
+  background: #25D366;
+}
+.contact-actions .messenger {
+  background: #0084FF;
+}
+
+.disclaimer {
+  display: block;
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.contact-form-card .form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.submit-btn {
+  background: #0D6EFD;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.submit-btn:hover {
+  background: #0b5ed7;
+  color: #fff;
+}
+
+/*contact css end*/
+
+/*footer part start*/
+/*footer part start*/
+
+#footer_part{
+  background: #1B3C74;
+  padding-top: 30px;
+}
+.footer_body ul li a{
+  color: lightgray;
+}

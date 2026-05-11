@@ -1,0 +1,186 @@
+/*Extra small devices portrait phones, less than 576px*/
+@media (max-width: 575.98px) {
+
+/*banner part*/
+.doctor-img img {
+    display: none;
+}
+
+.banner-img {
+  height: 100vh;
+  
+}
+#navbaritem ul li a {
+    text-align: right;
+}
+#navbaritem ul li a {
+    display: inline-block;
+}
+#navbaritem ul li {
+    text-align: right;
+}
+.pcl_img1 img,
+.pcl_img2 img{
+    position: static;    /* normal flow */
+    width: 100%;
+    max-width: 280px;
+    margin: 20px auto;
+    display: block;
+  }
+
+.pc_left{
+    min-height: auto;    /* remove min-height */
+  }
+.review_left {
+    margin-top: 15px;
+    text-align: center;
+    
+}
+.review_left {
+    margin-top: 15px !important;
+    text-align: center;
+    
+}
+/*ask question*/
+.que_right .left_cont ul li {
+    padding-bottom: 30px !important;
+}
+ 
+ /*footer part*/
+ #footer_part {
+    text-align: center;
+
+}
+#footer_part .d-flex {
+    justify-content: center;
+}
+
+
+
+
+ }
+ /* Responsive */
+@media (max-width: 767px) {
+    .hero-bg-image {
+        height: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-doctor-img {
+        max-width: 280px;
+        margin-bottom: 20px;
+    }
+}
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) { 
+ #navbaritem ul li a {
+    display: inline-block;
+}
+#navbaritem ul li {
+    text-align: right;
+}   
+.doctor-img img {
+    display: none;
+}
+#navbaritem ul li a {
+    text-align: right;
+}
+
+  .pcl_img1 img,
+  .pcl_img2 img{
+    position: static;    /* normal flow */
+    width: 100%;
+    max-width: 280px;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .pc_left{
+    min-height: auto;    /* remove min-height */
+  }
+.review_left {
+    margin-top: 15px !important;
+    text-align: center;
+    
+}
+/*ask question*/
+.que_right .left_cont ul li {
+    padding-bottom: 30px;
+}
+/*hero section*/
+    .hero-bg-image {
+        height: auto;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-doctor-img {
+        max-width: 280px;
+        margin-bottom: 20px;
+    }
+
+
+
+}
+
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+#navbaritem ul li a {
+    display: inline-block;
+}
+#navbaritem ul li {
+    text-align: right;
+} 
+#navbaritem ul li a {
+    text-align: right;
+}
+.review_left {
+    margin-top: 15px !important;
+    text-align: center;
+    
+}
+
+
+
+
+
+
+ }
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+
+#navbaritem ul li a{
+font-size: 10px !important;
+  
+}
+
+#nav_part .nav_title a{
+  font-size: 20px;
+}
+
+
+
+}
+/* Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) { 
+
+
+
+
+
+ }
+ @media (min-width: 1400px) { 
+
+.banner-img {
+  min-height: 450px !important ;
+}
+
+
+
+ }

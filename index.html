@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DoctorsBd</title>
+
+<!-- css link start -->
+
+<!-- font link -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+
+<!-- icon link -->
+<link rel="stylesheet" href="css/all.min.css">
+<link rel="stylesheet" href="css/bootstrap-icons.min.css">
+
+<!-- bootstrap link -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+
+<!--anumation frame link -->
+<link rel="stylesheet" href="css/slick.css">
+<link rel="stylesheet" href="css/slick-theme.css">
+<link rel="stylesheet" href="css/animate.min.css">
+
+<!-- responsive link -->
+<link rel="stylesheet" href="css/media.css">
+
+<!-- style link -->
+<link rel="stylesheet" href="css/style.css">
+<!-- css link end -->
+</head>
+<body>
+
+<!-- header part start -->
+<header>
+<div id="nav_part">
+	<nav class="navbar navbar-expand-lg ">
+		<div class="container">
+			<div class="nav_title"><a class="navbar-brand text-primary" href="#">HealthCorner</a></div>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbaritem" aria-controls="navbaritem" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbaritem">
+				<ul class="navbar-nav ms-auto  mb-2 mb-lg-0">
+					<li class="nav-item">
+						<a class="nav-link  mt-2" aria-current="page" href="#">Doctors</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#doctor-section">Hospitals</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#">Medicines</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#">Ambulance</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#">Blood</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#">Blog & News</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link mt-2" href="#">Contact</a>
+					</li>
+					<li class="nav-item ">
+						<button type="button" class="btn btn-primary rounded-2 ">Login/Sinup</button>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+</div>
+<div id="hero-banner" class="position-relative wow animate__animated animate__fadeInDown">
+
+	<!-- Background Image -->
+	<img src="img/bannerbg.jpg" alt="HealthCorner medical banner"
+	class="img-fluid w-100 hero-bg-image">
+
+	<!-- Overlay -->
+	<div class="hero-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center">
+		<div class="container">
+			<div class="row align-items-center">
+
+				<!-- Text Content -->
+				<div class="col-12 col-md-7 text-center text-white order-2 order-md-1 hero-content">
+					<h1 class="fs-2">“Right care, Right place, Right time. Making life easier.”</h1>
+					<p>Find all doctors, medical info & pharmacies in Bangladesh</p>
+				</div>
+
+				<!-- Doctor Image -->
+				<div class="col-12 col-md-5 text-center order-1 order-md-2 hero-doctor-image">
+					<img src="img/doctor.png"
+					alt="Professional doctor illustration"
+					class="img-fluid hero-doctor-img">
+				</div>
+
+			</div>
+		</div>
+	</div>
+</div>
+
+</header>
+
+<!-- header part end -->
+<!-- service search part start -->
+
+<section id="service-search" class="service-search py-5 wow animate__animated animate__fadeInRight">
+<div class="container">
+	<div class="row justify-content-center ">
+		<div class="col-lg-10">
+
+			<div class="search-card p-4 p-md-5">
+				<h4 class="text-center p-4 text-primary fw-bold">You may be looking for</h4>
+				<!-- Service Type -->
+				<ul class="nav nav-pills justify-content-center mb-4 service-tabs">
+					<li class="nav-item pe-4 mb-4">
+						<button class="nav-link service-btn active" type="button">
+							<i class="fa-solid fa-user-doctor"></i>
+							<span>Doctor</span>
+						</button>
+					</li>	
+					<li class="nav-item pe-4 mb-4">
+						<button class="nav-link service-btn" type="button">
+							<i class="fa-solid fa-hospital"></i>
+							<span>Hospital</span>
+						</button>
+					</li>
+					<li class="nav-item pe-4 mb-4">
+						<button class="nav-link service-btn " type="button">
+							<i class="fa-solid fa-capsules"></i>
+							<span>Pharmacy</span>
+						</button>
+					</li>
+					<li class="nav-item pe-4 mb-4">
+						<button class="nav-link service-btn " type="button">
+							<i class="fa-solid fa-truck-medical"></i>
+							<span>Ambulance</span>
+						</button>
+					</li>
+					<li class="nav-item">
+						<button class="nav-link service-btn " type="button">
+							<i class="fa-solid fa-droplet"></i>
+							<span>Blood</span>
+						</button>
+					</li>
+				</ul>
+
+				<!-- Search Form -->
+				<form>
+					<div class="row g-3">
+
+						<!-- Category (Doctor only, optional later JS hide/show) -->
+						<div class="col-md-4">
+							<select class="form-select">
+								<option selected disabled>Select Category</option>
+								<option>Cardiology</option>
+								<option>Medicine</option>
+								<option>Dermatology</option>
+								<option>Orthopedic</option>
+							</select>
+						</div>
+
+						<!-- District -->
+						<div class="col-md-4">
+							<select class="form-select">
+								<option selected disabled>Select District</option>
+								<option>Dhaka</option>
+								<option>Chittagong</option>
+								<option>Sylhet</option>
+								<option>Rajshahi</option>
+							</select>
+						</div>
+
+						<!-- Name / Service -->
+						<div class="col-md-4">
+							<input type="text" class="form-control"
+							placeholder="Doctor / Pharmacy / Service Name (Optional)">
+						</div>
+
+						<!-- Button -->
+						<div class="col-12 text-center mt-3">
+							<button class="btn btn-primary px-5">
+								Search
+							</button>
+						</div>
+
+					</div>
+				</form>
+
+			</div>
+
+		</div>
+	</div>
+	<div class="addslide wow animate__animated animate__slideInRight">
+		<div class="autoplay">
+			<div><img class="img-fluid p-2" src="img/image1.png" alt=""></div>
+			<div><img class="img-fluid p-2" src="img/image2.png" alt=""></div>
+			<div><img class="img-fluid p-2" src="img/image3.png" alt=""></div>
+			<div><img class="img-fluid p-2" src="img/image2.png" alt=""></div>
+			<div><img class="img-fluid p-2" src="img/image3.png" alt=""></div>
+		</div>
+	</div>
+
+</div>
+</section>
+
+<!-- service search part end -->
+<!-- doctor part start -->
+
+<section id="doctor-section">
+<div class="container">
+	<div class="section_title ">				
+		<h1 class="text-center pb-4  fw-bold fs-2 text-primary text-decoration-underline">Doctors</h1>
+	</div>
+	<!-- Doctor Search Card -->
+	<div class="doctor-search-card mb-4">
+		<div class="row g-2 align-items-center">
+			<!-- Speciality -->
+			<div class="col-md-3">
+				<label class="visually-hidden">Select Speciality</label>
+				<select class="form-select" aria-label="Select Speciality">
+					<option selected disabled>Select Speciality</option>
+					<option>Cardiology</option>
+					<option>Medicine</option>
+					<option>Dermatology</option>
+				</select>
+			</div>
+
+			<!-- District -->
+			<div class="col-md-3">
+				<label class="visually-hidden">Select District</label>
+				<select class="form-select" aria-label="Select District">
+					<option selected disabled>Select District</option>
+					<option>Dhaka</option>
+					<option>Chittagong</option>
+					<option>Sylhet</option>
+				</select>
+			</div>
+
+			<!-- Doctor Name -->
+			<div class="col-md-4">
+				<label class="visually-hidden">Doctor Name</label>
+				<input type="text" class="form-control" placeholder="Doctor name" aria-label="Doctor name">
+			</div>
+
+			<!-- Search Button -->
+			<div class="col-md-2 d-grid">
+				<button class="btn btn-primary w-100 rounded-3">Search</button>
+			</div>
+		</div>
+	</div>
+
+	<!-- Doctors Grid -->
+	<div class="row g-4">
+
+		<!-- Doctor Card 1 -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<div class="doctor-card">
+				<img src="img/doctor.png" alt="Dr. Salahuddin Mohammed Ali Haider" loading="lazy">
+				<div class="doctor-info">
+					<h3>Dr. Salahuddin Mohammed Ali Haider</h3>
+					<p class="text-primary mb-1">
+						<i class="fa-solid fa-stethoscope me-1 text-primary"></i>
+						Gastroenterology, Liver & Medicine Specialist
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-graduation-cap me-1 text-primary"></i>
+						MBBS, FCPS (Medicine), MD (Gastroenterology), FRCP (Glasgow), MACG (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-award me-1 text-primary"></i>
+						Training in Diagnostic & Therapeutic Endoscopy (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-user-tie me-1 text-primary"></i>
+						Associate Professor, Gastroenterology
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-hospital me-1 text-primary"></i>
+						Chittagong Medical College & Hospital
+					</p>
+					<div class="doctor-rating mb-2">
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<small class="text-muted ms-1">(309)</small>
+					</div>
+					<a href="doctordetails.html" target="_blank"><button class="btn btn-outline-primary w-100 btn-more">More Details</button></a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Doctor Card 2 -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<div class="doctor-card">
+				<img src="img/doctor.png" alt="Dr. Salahuddin Mohammed Ali Haider" loading="lazy">
+				<div class="doctor-info">
+					<h3>Dr. Salahuddin Mohammed Ali Haider</h3>
+					<p class="text-primary mb-1">
+						<i class="fa-solid fa-stethoscope me-1 text-primary"></i>
+						Gastroenterology, Liver & Medicine Specialist
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-graduation-cap me-1 text-primary"></i>
+						MBBS, FCPS (Medicine), MD (Gastroenterology), FRCP (Glasgow), MACG (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-award me-1 text-primary"></i>
+						Training in Diagnostic & Therapeutic Endoscopy (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-user-tie me-1 text-primary"></i>
+						Associate Professor, Gastroenterology
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-hospital me-1 text-primary"></i>
+						Chittagong Medical College & Hospital
+					</p>
+					<div class="doctor-rating mb-2">
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<small class="text-muted ms-1">(309)</small>
+					</div>
+					<a href="doctordetails.html" target="_blank"><button class="btn btn-outline-primary w-100 btn-more">More Details</button></a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Doctor Card 3 -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<div class="doctor-card">
+				<img src="img/doctor.png" alt="Dr. Salahuddin Mohammed Ali Haider" loading="lazy">
+				<div class="doctor-info">
+					<h3>Dr. Salahuddin Mohammed Ali Haider</h3>
+					<p class="text-primary mb-1">
+						<i class="fa-solid fa-stethoscope me-1 text-primary"></i>
+						Gastroenterology, Liver & Medicine Specialist
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-graduation-cap me-1 text-primary"></i>
+						MBBS, FCPS (Medicine), MD (Gastroenterology), FRCP (Glasgow), MACG (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-award me-1 text-primary"></i>
+						Training in Diagnostic & Therapeutic Endoscopy (USA)
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-user-tie me-1 text-primary"></i>
+						Associate Professor, Gastroenterology
+					</p>
+					<p class="text-muted small mb-1">
+						<i class="fa-solid fa-hospital me-1 text-primary"></i>
+						Chittagong Medical College & Hospital
+					</p>
+					<div class="doctor-rating mb-2">
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<i class="fa-solid fa-star text-warning"></i>
+						<small class="text-muted ms-1">(309)</small>
+					</div>
+					<a href="doctordetails.html" target="_blank"><button class="btn btn-outline-primary w-100 doctor-btn-more">More Details</button></a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- More Doctors Button -->
+	<div class="text-center mt-4">
+		<a href="doctorlist.html" target="_blank"><button class="btn btn-primary px-5">More Doctors</button></a>           
+	</div>
+</div>
+</section>
+
+
+
+<!-- specials part end -->
+<!-- hospital information part Section -->
+
+<section id="hospital-section">
+<div class="container">
+
+	<!-- Section Title -->
+	<div class="hospital-section-title text-center mb-4">
+		<h2>Hospital Information</h2>
+		<p>Find hospitals, emergency services & medical facilities near you</p>
+	</div>
+
+	<!-- Hospital Search -->
+	<div class="hospital-search-box mb-5">
+		<div class="row g-3 align-items-center">
+
+			<div class="col-md-3">
+				<select class="form-control hospital-search-input">
+					<option selected disabled>Hospital Type</option>
+					<option>Government</option>
+					<option>Private</option>
+					<option>Diagnostic</option>
+				</select>
+			</div>
+
+			<div class="col-md-3">
+				<select class="form-control hospital-search-input">
+					<option selected disabled>District</option>
+					<option>Dhaka</option>
+					<option>Chattogram</option>
+					<option>Sylhet</option>
+				</select>
+			</div>
+
+			<div class="col-md-4">
+				<input type="text" class="form-control hospital-search-input" placeholder="Hospital name">
+			</div>
+
+			<div class="col-md-2 d-grid">
+				<button class="hospital-search-btn">Search</button>
+			</div>
+
+		</div>
+	</div>
+
+	<!-- Hospital Cards -->
+	<div class="row">
+
+		<!-- Hospital Card -->
+		<div class="col-lg-4 col-md-6">
+			<article class="hospital-card">
+
+				<div class="hospital-card-image">
+					<img src="img/Chittagongmedical.jpg" alt="Chittagong Medical College Hospital" loading="lazy">
+				</div>
+
+				<div class="hospital-card-body">
+					<h3 class="hospital-name">Chittagong Medical College Hospital</h3>
+
+					<p class="hospital-type">Government Hospital</p>
+
+					<div class="hospital-services">
+						<span>🚑 Emergency</span>
+						<span>🛏 ICU</span>
+						<span>🏥 OT</span>
+						<span>⏱ 24/7</span>
+					</div>
+
+					<p class="hospital-location">
+						📍 Chattogram, Bangladesh
+					</p>
+
+					<div class="hospital-rating">
+						★★★★★ <span>(1,250)</span>
+					</div>
+
+				</div>
+
+				<div class="hospital-card-footer">
+					<a href="tel:999" class="hospital-call-btn">Call Now</a>
+					<a href="hospitaldetails.html" target="_blank" class="hospital-details-btn">View Details</a>
+				</div>
+
+			</article>
+		</div>
+		<!-- Hospital Card -->
+		<div class="col-lg-4 col-md-6">
+			<article class="hospital-card">
+
+				<div class="hospital-card-image">
+					<img src="img/Chittagongmedical.jpg" alt="Chittagong Medical College Hospital" loading="lazy">
+				</div>
+
+				<div class="hospital-card-body">
+					<h3 class="hospital-name">Chittagong Medical College Hospital</h3>
+
+					<p class="hospital-type">Government Hospital</p>
+
+					<div class="hospital-services">
+						<span>🚑 Emergency</span>
+						<span>🛏 ICU</span>
+						<span>🏥 OT</span>
+						<span>⏱ 24/7</span>
+					</div>
+
+					<p class="hospital-location">
+						📍 Chattogram, Bangladesh
+					</p>
+
+					<div class="hospital-rating">
+						★★★★★ <span>(1,250)</span>
+					</div>
+
+				</div>
+
+				<div class="hospital-card-footer">
+					<a href="tel:999" class="hospital-call-btn">Call Now</a>
+					<a href="hospitaldetails.html" target="_blank" class="hospital-details-btn">View Details</a>
+				</div>
+
+			</article>
+		</div>
+		<!-- Hospital Card -->
+		<div class="col-lg-4 col-md-6">
+			<article class="hospital-card">
+
+				<div class="hospital-card-image">
+					<img src="img/Chittagongmedical.jpg" alt="Chittagong Medical College Hospital" loading="lazy">
+				</div>
+
+				<div class="hospital-card-body">
+					<h3 class="hospital-name">Chittagong Medical College Hospital</h3>
+
+					<p class="hospital-type">Government Hospital</p>
+
+					<div class="hospital-services">
+						<span>🚑 Emergency</span>
+						<span>🛏 ICU</span>
+						<span>🏥 OT</span>
+						<span>⏱ 24/7</span>
+					</div>
+
+					<p class="hospital-location">
+						📍 Chattogram, Bangladesh
+					</p>
+
+					<div class="hospital-rating">
+						★★★★★ <span>(1,250)</span>
+					</div>
+
+				</div>
+
+				<div class="hospital-card-footer">
+					<a href="tel:999" class="hospital-call-btn">Call Now</a>
+					<a href="hospitaldetails.html" target="_blank" class="hospital-details-btn">View Details</a>
+				</div>
+
+			</article>
+		</div>
+
+		<!-- Duplicate cards as needed -->
+
+	</div>
+
+	<!-- More Button -->
+	<div class="text-center mt-4">
+		<a href="hospitallist.html" target="_blank"><button class="hospital-more-btn">More Hospitals</button></a>
+	</div>
+
+</div>
+</section>
+
+<!-- hospital information part end -->
+<!-- pharmacy part  start-->
+
+<section id="pharmacy-section">
+<div class="container">
+
+	<!-- Section Title -->
+	<div class="text-center mb-5">
+		<h2 class="fw-bold text-primary">Pharmacies Near You</h2>
+		<p>Find licensed pharmacies with complete information</p>
+	</div>
+
+	<!-- Search Card -->
+	<div class="pharmacy-search-card mb-5 p-4 p-md-5 bg-white rounded-4 shadow-sm">
+		<form>
+			<div class="row g-3 align-items-center">
+
+				<!-- Location (Mandatory) -->
+				<div class="col-md-4">
+					<select class="form-select">
+						<option selected disabled>Select Location</option>
+						<option>Panchlaish, Chattogram</option>
+						<option>GEC Circle, Chattogram</option>
+						<option>Agrabad, Chattogram</option>
+						<option>Dhaka</option>
+					</select>
+				</div>
+
+				<!-- Pharmacy Name (Optional) -->
+				<div class="col-md-4">
+					<input type="text" class="form-control" placeholder="Pharmacy Name (Optional)">
+				</div>
+
+				<!-- Search Button -->
+				<div class="col-md-4 d-grid">
+					<button class="btn btn-primary w-100">Search</button>
+				</div>
+
+			</div>
+		</form>
+	</div>
+
+	<!-- Pharmacy Cards -->
+	<div class="row">
+		<div class="col-lg-4 col-md-6 mt-4">
+			<div class="pharmacy-shop-card">
+
+				<div class="pharmacy-card-img">
+					<img src="img/pharmacy.jpg" alt="Popular Pharmacy">
+					<span class="pharmacy-status open">Open</span>
+					<span class="pharmacy-verified">✔ Verified</span>
+				</div>
+
+				<div class="pharmacy-card-body">
+					<h5 class="pharmacy-name text-primary">Popular Pharmacy</h5>
+
+					<p class="pharmacy-location">
+						<i class="fa-solid fa-location-dot text-primary"></i>
+						Panchlaish, Chattogram
+					</p>
+
+					<!-- ✅ Added short info -->
+					<p class="pharmacy-time">
+						<i class="fa-solid fa-clock text-primary"></i>
+						9:00 AM – 9:00 PM
+					</p>
+
+					<p class="pharmacy-phone">
+						<i class="fa-solid fa-phone text-primary"></i>
+						+880123456789
+					</p>
+
+					<p class="pharmacy-trust">
+						<i class="fa-solid fa-shield-halved text-primary"></i>
+						Certified & Trusted Pharmacy
+					</p>
+
+					<div class="pharmacy-rating text-">
+						★★★★★ <small>(230)</small>
+					</div>
+
+					<!-- ✅ Action buttons -->
+					<div class="pharmacy-actions">
+						<a href="tel:+880123456789" class="action-btn call">
+							<i class="fa-solid fa-phone"></i>
+						</a>
+
+						<a href="https://www.google.com/maps" target="_blank" class="action-btn direction">
+							<i class="fa-solid fa-location-arrow"></i>
+						</a>
+					</div>
+
+					<a href="pharmacydetails.html" target="_blank" class="btn btn-outline-primary w-100 mt-3">
+						View Details
+					</a>
+				</div>
+
+			</div>
+		</div>
+		<div class="col-lg-4 col-md-6 mt-4">
+			<div class="pharmacy-shop-card">
+
+				<div class="pharmacy-card-img">
+					<img src="img/pharmacy.jpg" alt="Popular Pharmacy">
+					<span class="pharmacy-status open">Open</span>
+					<span class="pharmacy-verified">✔ Verified</span>
+				</div>
+
+				<div class="pharmacy-card-body">
+					<h5 class="pharmacy-name">Popular Pharmacy</h5>
+
+					<p class="pharmacy-location">
+						<i class="fa-solid fa-location-dot"></i>
+						Panchlaish, Chattogram
+					</p>
+
+					<!-- ✅ Added short info -->
+					<p class="pharmacy-time">
+						<i class="fa-solid fa-clock"></i>
+						9:00 AM – 9:00 PM
+					</p>
+
+					<p class="pharmacy-phone">
+						<i class="fa-solid fa-phone"></i>
+						+880123456789
+					</p>
+
+					<p class="pharmacy-trust">
+						<i class="fa-solid fa-shield-halved"></i>
+						Certified & Trusted Pharmacy
+					</p>
+
+					<div class="pharmacy-rating">
+						★★★★★ <small>(230)</small>
+					</div>
+
+					<!-- ✅ Action buttons -->
+					<div class="pharmacy-actions">
+						<a href="tel:+880123456789" class="action-btn call">
+							<i class="fa-solid fa-phone"></i>
+						</a>
+
+						<a href="https://www.google.com/maps" target="_blank" class="action-btn direction">
+							<i class="fa-solid fa-location-arrow"></i>
+						</a>
+					</div>
+
+					<a href="pharmacydetails.html" target="_blank" class="btn btn-outline-primary w-100 mt-3">
+						View Details
+					</a>
+				</div>
+
+			</div>
+		</div>
+		<div class="col-lg-4 col-md-6 mt-4">
+			<div class="pharmacy-shop-card">
+
+				<div class="pharmacy-card-img">
+					<img src="img/pharmacy.jpg" alt="Popular Pharmacy">
+					<span class="pharmacy-status open">Open</span>
+					<span class="pharmacy-verified">✔ Verified</span>
+				</div>
+
+				<div class="pharmacy-card-body">
+					<h5 class="pharmacy-name">Popular Pharmacy</h5>
+
+					<p class="pharmacy-location">
+						<i class="fa-solid fa-location-dot"></i>
+						Panchlaish, Chattogram
+					</p>
+
+					<!-- ✅ Added short info -->
+					<p class="pharmacy-time">
+						<i class="fa-solid fa-clock"></i>
+						9:00 AM – 9:00 PM
+					</p>
+
+					<p class="pharmacy-phone">
+						<i class="fa-solid fa-phone"></i>
+						+880123456789
+					</p>
+
+					<p class="pharmacy-trust">
+						<i class="fa-solid fa-shield-halved"></i>
+						Certified & Trusted Pharmacy
+					</p>
+
+					<div class="pharmacy-rating">
+						★★★★★ <small>(230)</small>
+					</div>
+
+					<!-- ✅ Action buttons -->
+					<div class="pharmacy-actions">
+						<a href="tel:+880123456789" class="action-btn call">
+							<i class="fa-solid fa-phone"></i>
+						</a>
+
+						<a href="https://www.google.com/maps" target="_blank" class="action-btn direction">
+							<i class="fa-solid fa-location-arrow"></i>
+						</a>
+					</div>
+
+					<a href="pharmacydetails.html" target="_blank" class="btn btn-outline-primary w-100 mt-3">
+						View Details
+					</a>
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+	<!-- More Pharmacies Button -->
+	<div class="text-center mt-5">
+		<a href="pharmacyllist.html" target="_blan" class="btn btn-primary btn-lg px-5">More Pharmacies</a>
+	</div>
+
+</div>
+</section>
+
+
+
+<!-- pharmacy part  end -->
+<!-- ambulance part  start -->
+<section id="ambulance-section">
+<div class="container">
+
+	<!-- Section Title -->
+	<header class="ambulance-section-title text-center">
+		<h2>Find Ambulance Service</h2>
+		<p>Search emergency ambulance services near your location</p>
+	</header>
+
+	<!-- Search Box -->
+	<div class="ambulance-search-box">
+		<form class="row g-3">
+
+			<div class="col-md-4">
+				<select class="form-select">
+					<option selected disabled>Select District</option>
+					<option>Dhaka</option>
+					<option>Chittagong</option>
+					<option>Sylhet</option>
+					<option>Rajshahi</option>
+				</select>
+			</div>
+
+			<div class="col-md-3">
+				<select class="form-select ambulance-input">
+					<option value="">Ambulance Type</option>
+					<option>ICU Ambulance</option>
+					<option>AC Ambulance</option>
+					<option>Non-AC Ambulance</option>
+					<option>Freezing Ambulance</option>
+				</select>
+			</div>
+
+			<div class="col-md-3">
+				<input type="text" class="form-control ambulance-input"
+				placeholder="Ambulance Name (optional)">
+			</div>
+
+			<div class="col-md-2">
+				<button type="submit" class="ambulance-search-btn">
+					<i class="fa-solid fa-magnifying-glass"></i> Search
+				</button>
+			</div>
+
+		</form>
+	</div>
+
+	<!-- Ambulance Cards -->
+	<div class="row mt-5">
+
+		<!-- Card -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<article class="ambulance-card">
+
+				<!-- Image -->
+				<div class="ambulance-card-image">
+					<img src="img/ambulance.jpg" alt="City Emergency Ambulance">
+					<span class="ambulance-status available">Available</span>
+					<span class="ambulance-type">ICU Ambulance</span>
+				</div>
+
+				<div class="ambulance-card-body">
+					<h3 class="ambulance-name">City Emergency Ambulance</h3>
+
+					<p class="ambulance-location">
+						<i class="fa-solid fa-location-dot"></i>
+						Chattogram Medical Area
+					</p>
+
+					<p class="ambulance-phone">
+						<i class="fa-solid fa-phone"></i>
+						+880 1711-000000
+					</p>
+
+					<ul class="ambulance-info">
+						<li>24/7 Service</li>
+						<li>Oxygen Support</li>
+						<li>Trained Paramedic</li>
+					</ul>
+				</div>
+
+				<div class="ambulance-card-footer">
+					<a href="tel:+8801711000000" class="ambulance-call-btn">
+						<i class="fa-solid fa-phone"></i> Call Now
+					</a>
+					<a href="ambulancedetails.html" target="_blank" class="ambulance-details-btn">Details</a>
+				</div>
+
+			</article>
+
+		</div>   
+		<!-- Card -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<article class="ambulance-card">
+
+				<!-- Image -->
+				<div class="ambulance-card-image">
+					<img src="img/ambulance.jpg" alt="City Emergency Ambulance">
+					<span class="ambulance-status available">Available</span>
+					<span class="ambulance-type">ICU Ambulance</span>
+				</div>
+
+				<div class="ambulance-card-body">
+					<h3 class="ambulance-name">City Emergency Ambulance</h3>
+
+					<p class="ambulance-location">
+						<i class="fa-solid fa-location-dot"></i>
+						Chattogram Medical Area
+					</p>
+
+					<p class="ambulance-phone">
+						<i class="fa-solid fa-phone"></i>
+						+880 1711-000000
+					</p>
+
+					<ul class="ambulance-info">
+						<li>24/7 Service</li>
+						<li>Oxygen Support</li>
+						<li>Trained Paramedic</li>
+					</ul>
+				</div>
+
+				<div class="ambulance-card-footer">
+					<a href="tel:+8801711000000" class="ambulance-call-btn">
+						<i class="fa-solid fa-phone"></i> Call Now
+					</a>
+					<a href="ambulancedetails.html" target="_blank" class="ambulance-details-btn">Details</a>
+				</div>
+
+			</article>
+
+		</div>
+		<!-- Card -->
+		<div class="col-lg-4 col-md-6 mb-4">
+			<article class="ambulance-card">
+
+				<!-- Image -->
+				<div class="ambulance-card-image">
+					<img src="img/ambulance.jpg" alt="City Emergency Ambulance">
+					<span class="ambulance-status available">Available</span>
+					<span class="ambulance-type">ICU Ambulance</span>
+				</div>
+
+				<div class="ambulance-card-body">
+					<h3 class="ambulance-name">City Emergency Ambulance</h3>
+
+					<p class="ambulance-location">
+						<i class="fa-solid fa-location-dot"></i>
+						Chattogram Medical Area
+					</p>
+
+					<p class="ambulance-phone">
+						<i class="fa-solid fa-phone"></i>
+						+880 1711-000000
+					</p>
+
+					<ul class="ambulance-info">
+						<li>24/7 Service</li>
+						<li>Oxygen Support</li>
+						<li>Trained Paramedic</li>
+					</ul>
+				</div>
+
+				<div class="ambulance-card-footer">
+					<a href="tel:+8801711000000" class="ambulance-call-btn">
+						<i class="fa-solid fa-phone"></i> Call Now
+					</a>
+					<a href="ambulancedetails.html" target="_blank" class="ambulance-details-btn">Details</a>
+				</div>
+
+			</article>
+
+		</div>
+
+		<!-- Repeat Card -->
+		<!-- Duplicate for loop data -->
+
+	</div>
+	<!-- More Pharmacies Button -->
+	<div class="text-center mt-5">
+		<a href="ambulancelist.html" target="_blank" class="btn btn-primary btn-lg px-5">More Ambulance</a>
+	</div>
+
+</div>
+</section>
+<!-- ambulance part  end -->
+<!-- blood part  end -->
+<section id="blood-donor-section">
+<div class="container">
+
+	<!-- Section Header -->
+	<div class="section-header text-center mb-5">
+		<h2>Blood Donor</h2>
+		<p>Find verified blood donors near your location</p>
+	</div>
+
+	<!-- Search Box -->
+	<div class="donor-search-box mb-5">
+		<form class="row g-3">
+			<div class="col-lg-4 col-md-6">
+				<select class="form-select">
+					<option selected>Select Blood Group</option>
+					<option>A+</option>
+					<option>A-</option>
+					<option>B+</option>
+					<option>B-</option>
+					<option>O+</option>
+					<option>O-</option>
+					<option>AB+</option>
+					<option>AB-</option>
+				</select>
+			</div>
+
+			<div class="col-md-4">
+				<select class="form-select">
+					<option selected disabled>Select District</option>
+					<option>Dhaka</option>
+					<option>Chittagong</option>
+					<option>Sylhet</option>
+					<option>Rajshahi</option>
+				</select>
+			</div>
+
+			<div class="col-lg-4">
+				<button type="submit" class="btn donor-search-btn w-100">
+					Search Donor
+				</button>
+			</div>
+		</form>
+	</div>
+
+	<!-- Donor Cards -->
+	<div class="row g-4">
+
+		<!-- Card 1 -->
+		<!-- Card 3 -->
+		<div class="col-lg-4 col-md-6">
+			<div class="blood-donor-card">
+				<span class="blood-group">AB+</span>
+
+				<h5 class="donor-name">Nafis Rahman</h5>
+
+				<p class="donor-meta">
+					<i class="fa-solid fa-location-dot text-primary"></i>
+					Halishahar, Chattogram
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-circle-user text-primary"></i>
+					Age: 25
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-clock text-primary"></i>
+					Last Donation: 5 months ago
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-phone text-primary"></i>
+					+8801911223344
+				</p>
+
+				<div class="donor-actions">
+					<a href="tel:+8801911223344" class="action-btn call-btn">
+						<i class="fa-solid fa-phone"></i>
+						Call
+					</a>
+
+					<a href="https://wa.me/8801911223344" class="action-btn whatsapp-btn">
+						<i class="fa-brands fa-whatsapp"></i>
+						WhatsApp
+					</a>
+
+					<a href="donordetails.html" target="_blank" class="action-btn view-btn">
+						View Details
+					</a>
+				</div>
+			</div>
+		</div>
+
+		<!-- Card 2 -->
+		<!-- Card 3 -->
+		<div class="col-lg-4 col-md-6">
+			<div class="blood-donor-card">
+				<span class="blood-group">AB+</span>
+
+				<h5 class="donor-name">Nafis Rahman</h5>
+
+				<p class="donor-meta">
+					<i class="fa-solid fa-location-dot text-primary"></i>
+					Halishahar, Chattogram
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-circle-user text-primary"></i>
+					Age: 25
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-clock text-primary"></i>
+					Last Donation: 5 months ago
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-phone text-primary"></i>
+					+8801911223344
+				</p>
+
+				<div class="donor-actions">
+					<a href="tel:+8801911223344" class="action-btn call-btn">
+						<i class="fa-solid fa-phone"></i>
+						Call
+					</a>
+
+					<a href="https://wa.me/8801911223344" class="action-btn whatsapp-btn">
+						<i class="fa-brands fa-whatsapp"></i>
+						WhatsApp
+					</a>
+
+					<a href="donordetails.html" target="_blank" class="action-btn view-btn">
+						View Details
+					</a>
+				</div>
+			</div>
+		</div>
+		<!-- Card 3 -->
+		<div class="col-lg-4 col-md-6">
+			<div class="blood-donor-card">
+				<span class="blood-group">AB+</span>
+
+				<h5 class="donor-name">Nafis Rahman</h5>
+
+				<p class="donor-meta">
+					<i class="fa-solid fa-location-dot text-primary"></i>
+					Halishahar, Chattogram
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-circle-user text-primary"></i>
+					Age: 25
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-clock text-primary"></i>
+					Last Donation: 5 months ago
+				</p>
+				<p class="donor-meta">
+					<i class="fa-solid fa-phone text-primary"></i>
+					+8801911223344
+				</p>
+
+				<div class="donor-actions">
+					<a href="tel:+8801911223344" class="action-btn call-btn">
+						<i class="fa-solid fa-phone"></i>
+						Call
+					</a>
+
+					<a href="https://wa.me/8801911223344" class="action-btn whatsapp-btn">
+						<i class="fa-brands fa-whatsapp"></i>
+						WhatsApp
+					</a>
+
+					<a href="donordetails.html" target="_blank" class="action-btn view-btn">
+						View Details
+					</a>
+				</div>
+			</div>
+		</div>
+
+	</div>
+
+	<!-- More Donor Button -->
+	<div class="text-center mt-5">
+		<a href="#" class="more-donor-btn">More Donors</a>
+	</div>
+
+</div>
+</section>
+<!-- blood part  end -->
+
+<!-- blog part start-->
+
+<section id="blog ">
+<div class="container">
+	<div class="blog_body mb-5">
+		<div class="section_title pb-4 pt-5">
+			<h6 class="text-primary text-center">Blog & News</h6>
+			<h4 class="text-center pb-4  fw-bold fs-2">Read Our Latest News</h4>
+		</div>
+		<div class="row">
+			<div class="col-md-4 col-12 wow animate__animated animate__slideInLeft">
+				<div class="card shadow mb-4">
+					<img src="img/blogimg1.png" class="card-img-top" alt="...">
+					<div class="card-body">
+						<p class="card-title">Medical |<span> March 31, 2022</span></p>
+						<h5 class="card-text">6 Tips To Protect Your Mental Health When You’re Sick</h5>
+						<p class="card-text"><img class="pe-2" src="img/bimg.png" alt="">Rebecca Lee</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4 col-12 wow animate__animated animate__slideInDown">
+				<div class="card shadow mb-4">
+					<img src="img/blogimg1.png" class="card-img-top" alt="...">
+					<div class="card-body">
+						<p class="card-title">Medical |<span> March 31, 2022</span></p>
+						<h5 class="card-text">6 Tips To Protect Your Mental Health When You’re Sick</h5>
+						<p class="card-text"><img class="pe-2" src="img/bimg.png" alt="">Rebecca Lee</p>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4 col-12 wow animate__animated animate__slideInRight">
+				<div class="card shadow">
+					<img src="img/blogimg1.png" class="card-img-top" alt="...">
+					<div class="card-body">
+						<p class="card-title">Medical |<span> March 31, 2022</span></p>
+						<h5 class="card-text">6 Tips To Protect Your Mental Health When You’re Sick</h5>
+						<p class="card-text"><img class="pe-2" src="img/bimg.png" alt="">Rebecca Lee</p>
+					</div>
+				</div>
+			</div>
+		</div>	
+	</div>
+</div>
+</section>
+
+<!-- blog part end-->
+<!-- contact part start-->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-title text-center mb-5">
+      <h2>Contact Us</h2>
+      <p>If you have any questions, suggestions or need support, feel free to contact us.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-lg-5">
+        <div class="contact-info-card">
+          <h5>Get in Touch</h5>
+
+          <p><i class="fa-solid fa-location-dot"></i> Bangladesh</p>
+          <p><i class="fa-solid fa-phone"></i> +880 1234 567890</p>
+          <p><i class="fa-solid fa-envelope"></i> support@healthcorner.com</p>
+
+          <div class="contact-actions">
+            <a href="tel:+8801234567890" class="btn call">
+              <i class="fa-solid fa-phone"></i> Call
+            </a>
+            <a href="https://wa.me/8801234567890" target="_blank" class="btn whatsapp">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <a href="https://m.me/healthcorner" target="_blank" class="btn messenger d-flex ">
+              <i class="fa-brands fa-facebook-messenger pe-2 pt-1"></i> Messenger
+            </a>
+          </div>
+
+          <small class="disclaimer">
+            ⚠️ HealthCorner does not provide emergency medical services.
+            Please contact local emergency numbers for urgent help.
+          </small>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-7">
+        <div class="contact-form-card">
+          <h5>Send Us a Message</h5>
+          <form>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <input type="text" class="form-control" placeholder="Your Name" required>
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" placeholder="Your Email" required>
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control" placeholder="Subject">
+              </div>
+              <div class="col-12">
+                <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn submit-btn ">
+                  <i class="fa-solid fa-paper-plane"></i> Send Message
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- contact part end-->
+
+<!-- footer part start-->
+<footer id="footer_part" class="wow animate__animated animate__slideInDown">
+<div class="container">
+	<div class="footer_body pb-4 border-bottom border-secondary">
+		<div class="row">
+			<div class="col-lg-4">
+				<div class="footer_f text-light">
+					<div class="f-nam d-flex">
+						<i class="fa-solid fa-heart-circle-check text-white bg-primary p-1 me-2"></i>
+						<h6 class="fw-bold text-primary">Surya Nursing Home</h6>
+					</div>
+					<address>Sahibabad, Ghaziabad, Uttar Pradesh 201005</address>
+					<p>+91-88787878787</p>
+					<p>info@Suryanursinghome.com</p>
+					<div class="med_icon">
+						<a href="#"><i class="fa-brands fa-facebook rounded-circle fs-2 text-white bg-primary  me-2"></i></a>
+						<a href="#"><i class="fa-brands fa-twitter rounded-circle fs-5 text-primary bg-white p-2  me-2"></i></a>
+						<a href="#"><i class="fa-brands fa-youtube rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>
+						<a href="#"><i class="fa-brands fa-pinterest rounded-circle fs-5 text-primary bg-white p-2 me-2"></i></a>							
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-2">
+				<div class="sec_col">
+					<ul class="list-unstyled">
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>About Us</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Pricing</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Our Gallery</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Appointment</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Privacy Policy</a></li>			
+					</ul>
+				</div>
+			</div>
+			<div class="col-lg-3">
+				<div class="third_col">
+					<ul class="list-unstyled">
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+					</ul>
+				</div>
+			</div>
+			<div class="col-lg-3">
+				<div class="third_col">
+					<ul class="list-unstyled">
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Orthology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Neurology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Dental Care</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Opthalmology</a></li>
+						<li><a href="#" class=""><i class="fa-solid fa-chevron-right pe-2"></i>Cardiology</a></li>			
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="copy_right text-light d-flex justify-content-between p-2">
+		<p>Copyright ©2023 Surya Nursing Home.com. All Rights Reserved</p>
+		<p>Develop by Md Delowar Hossain</p>
+	</div>
+</div>
+</footer>
+<!-- footer part end-->
+
+
+
+
+
+
+
+
+<!-- js link start -->
+<script src="js/all.min.js"></script>	
+<script src="js/bootstrap.bundle.min.js"></script>	
+<script src="js/jquery-3.7.1.min.js"></script>	
+<script src="js/slick.min.js"></script>	
+<script src="js/wow.min.js"></script>	
+<script src="js/script.js"></script>
+<!-- js link end -->	
+</body>
+</html>
